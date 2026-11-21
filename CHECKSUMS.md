@@ -1,47 +1,46 @@
-# D0.6 文件校驗清單
+# D0.7 文件校驗清單
 
-本清單由文件包產生，記錄 UTF-8／LF 檔案的 SHA-256；不包含本清單自身。
-雜湊一致只證明內容版本，不證明模型理解、權限有效或 Runtime 通過。
-規範更新後重新產生；來源 commit 另由 Git 取得。
+本清單記錄 UTF-8／LF 檔案的 SHA-256；不包含本清單自身。雜湊一致只證明內容版本，不證明模型理解、權限有效或 Runtime 通過。規範更新後重新產生；來源 commit 另由 Git 取得。
 
 | 檔案 | 位元組 | SHA-256 |
 | --- | ---: | --- |
-| [00-START-HERE.md](00-START-HERE.md) | 2126 | `6478f29979474f10d059326e4f067c319a841c5dbe506bf1e83e15dd2d1838f9` |
-| [AGENTS.md](AGENTS.md) | 2007 | `b4c340a0a85802d912ca97d2919198ebb2741ac47bc0c6d08d32a08c886febe8` |
+| [00-START-HERE.md](00-START-HERE.md) | 2554 | `d4fab5c21201ccff732f2337c7711cb9ace83b103865aa2108b386134efe7f7a` |
+| [AGENTS.md](AGENTS.md) | 2288 | `cd16e5332a78f5a917902fd9390ea3102f53eb364bcea85af8923a6fa298b71f` |
 | [CLAUDE.md](CLAUDE.md) | 186 | `095760ce80db32992d1789b0b99f46c2f5692e2f12e25e146e251d1497fd8558` |
-| [DRAFT-D0.6.md](DRAFT-D0.6.md) | 58323 | `720ad34ca9673c758e46a7c37396bae8cc24b4fc09e35b8dfd4df89ea143a3e7` |
-| [READING-MANIFEST.md](READING-MANIFEST.md) | 2891 | `b4c6fca13a114ff398ce2ec775a09f7b28bf130a620428c3a606e0148465996c` |
-| [README.md](README.md) | 3062 | `8cd6f07dbf184d0db446c348e521110ec8bdd585a136e9c88ac7d1928503860b` |
-| [roles/architect.md](roles/architect.md) | 870 | `db13c39396024e9961939e409d04bcdf0af438f298581ee6ed61c21660c1844b` |
-| [roles/backend.md](roles/backend.md) | 963 | `4c54878178c087a4352375c5e21cd21ae92fa35fcf320b358a898c164f1306c7` |
-| [roles/coordinator.md](roles/coordinator.md) | 1495 | `69047b6da164af2e8d943f749eb9be38f9d1e054e58d113254c4cf33deaadffd` |
-| [roles/database.md](roles/database.md) | 972 | `a9fa4bbab306203785fb555e5702d5ad2fd684581bfdeacc4dea4af02e28cd8a` |
-| [roles/director.md](roles/director.md) | 1282 | `f4d58314a7d81c11653a8a494b37ad180935dcb130dd9fdaa130c8d11e284e6c` |
-| [roles/frontend.md](roles/frontend.md) | 1054 | `d274056ba42396bd6e3d5192aeea7fdf8f8c0caa9c2c5cd5035f2d1acf521b74` |
-| [roles/README.md](roles/README.md) | 1850 | `347c053bacc183acc2014438da50c0148c0d5ebea22dbdda406f82773dd5de7a` |
-| [roles/reviewer.md](roles/reviewer.md) | 999 | `89765663661fbf0c0192c941d86525c52b902bdd9a1bbbb6eb870a03819e84ee` |
-| [roles/ui-verifier.md](roles/ui-verifier.md) | 982 | `8d83443068e0825c5609a5155b0dfce0fa97bc41087f7bfa45b4c80e38ffa816` |
-| [setup/MAC-BOOTSTRAP.md](setup/MAC-BOOTSTRAP.md) | 3440 | `35f336e2a16ebc93247ee27018e90065193dc737297ac5a74dc9746a417d1c61` |
-| [setup/MAC-PROMPT.md](setup/MAC-PROMPT.md) | 1533 | `1d4a1fcf8174b9fe433b3d802b0f64a1147077d7d86a2427a048ced905a33b50` |
-| [setup/VERIFICATION.md](setup/VERIFICATION.md) | 3443 | `8277bfa59f26cfdcfc2160452887597642c563e9c2cf94ba8e803be857440cfd` |
-| [skills/README.md](skills/README.md) | 1644 | `1adc38d7b37c4b0573ae75fd0856e9611b51fe960e5ad19d2a156e4274f37eca` |
-| [sources/ADAPTATIONS.md](sources/ADAPTATIONS.md) | 2130 | `42a742ff8cf3d5ac6f704023dd3c0124ee132a9998aa300bc960c9dfcca8ce63` |
-| [sources/GITHUB-SOURCES.md](sources/GITHUB-SOURCES.md) | 4736 | `5f3811f4808039eeb9203bd3b2d36a748c7627521af10116da05abb853ce0eb0` |
-| [standards/01-company.md](standards/01-company.md) | 3287 | `3924277a2d07a0d8ff7dbf7b1177902bbe328cfef7c3d3b4ca9becbc532e1584` |
-| [standards/02-workflow.md](standards/02-workflow.md) | 2636 | `d303c12fa23c68f15de3e4335e39f5aacd711f90d562ce2b54f84503ef40a8b0` |
-| [standards/03-communication.md](standards/03-communication.md) | 4538 | `5215a45c751ed99f93f2e4c7476f46535dd81fe8ea17ebd964015843b35bd2c2` |
-| [standards/04-contracts.md](standards/04-contracts.md) | 2620 | `2f79dfceb85c7d1bc82ed6b9c1e2e4cee0becdd444e73e293d03c80a2b7f296f` |
-| [standards/05-acceptance.md](standards/05-acceptance.md) | 2702 | `32b15ae8281eaafb5172c423442c015d9d738b1ea2de32ad66eed7407d863c06` |
-| [standards/06-memory-recovery.md](standards/06-memory-recovery.md) | 3114 | `94702e6ef2c4af919e592dcdcd05ad4b85bcc61d85edeb7042d8e73914c3810e` |
-| [standards/07-capabilities.md](standards/07-capabilities.md) | 2164 | `9d3ea05d840d0ef3b23e3493db09f2cb2701b1c20be47045de0d63cd4cb59dd5` |
-| [templates/CHANGE.md](templates/CHANGE.md) | 1285 | `0bda9a9bcc6b4164bd52285ca053c5dc87cda259bb4bfcd162b641f48fd75438` |
-| [templates/HANDOFF.md](templates/HANDOFF.md) | 933 | `7d0071f3e032b2c72ef1a9d61401554bcd8c3238fc1d10a959cf34be1ad29d2e` |
-| [templates/LOAD-RECEIPT.md](templates/LOAD-RECEIPT.md) | 1140 | `97089f79f6d911c2feb2e24fb3c7719bf58cf19593e16090be73acad229732e7` |
-| [templates/PROJECT-AGENTS.md](templates/PROJECT-AGENTS.md) | 1178 | `682c5d790648c0a48cc7be4e7eb82348edac181ef35eb3988219176ab12b40d5` |
+| [DRAFT-D0.7.md](DRAFT-D0.7.md) | 70847 | `4ca80b1a07d67f0572fad0d515977c8fcde81cfd1041cffe59dd85a2d7319e71` |
+| [READING-MANIFEST.md](READING-MANIFEST.md) | 3204 | `ab27d98ae0dba601f3a457de4dc2f2e3f6339e71c7ea0f61c465b1086ba085cd` |
+| [README.md](README.md) | 3678 | `c8881dbca86a43bfcab844d275dd4e94add4fbe7e5c8d23eeea8298c3b6b8b7e` |
+| [VERSION.md](VERSION.md) | 2388 | `35b54834d6b88f695047109e06f25d949ea0c55944dbff516c2bd97d99ac08be` |
+| [roles/README.md](roles/README.md) | 2083 | `2dd81ec09b592c5df9ee24416d7630dd5f2e51cf2427634702cb762a6b9e6d7a` |
+| [roles/architect.md](roles/architect.md) | 870 | `2bd8b6d133026a8ee30b8df5a925ff2a634a2aa6c2517f68517d79fb533c7bb0` |
+| [roles/backend.md](roles/backend.md) | 1121 | `2fc4b2cbaeba80bb0b5e3858aea3c7af2caf0b95683fdfa82ecb64a9597047e3` |
+| [roles/coordinator.md](roles/coordinator.md) | 1760 | `d478271362f05e2b9cf3a5a53014282af907e5482462313b4d922217e8f7d2a0` |
+| [roles/database.md](roles/database.md) | 972 | `13625b666d7d623086ce62518b7732e431d55fb6ceb5d63f88535e6afc834b11` |
+| [roles/director.md](roles/director.md) | 1453 | `3013b6850864b6f98ae44739bdeca0e3a4ed9e5716b209bb2bbb94ee91872ad1` |
+| [roles/frontend.md](roles/frontend.md) | 1219 | `bda6d18dff86c6489cec406e0ee523ab641c0024c13fac3505880df774a6ccd9` |
+| [roles/reviewer.md](roles/reviewer.md) | 1148 | `84790deb24e4278f45106eec1fdc5e729fdd3d82e1e2ee20cef8288c8a282a30` |
+| [roles/ui-verifier.md](roles/ui-verifier.md) | 982 | `a5e230d25653f036208042b45920601b197dc50862ac111fd6a8fd8d3ab22145` |
+| [setup/MAC-BOOTSTRAP.md](setup/MAC-BOOTSTRAP.md) | 3440 | `47e4d6b1a0b449ba67f74344662547ef83f2e4a194b35270c8f42970a5889491` |
+| [setup/MAC-PROMPT.md](setup/MAC-PROMPT.md) | 1643 | `53055b86b1ea163f0c224e66ca930410ae0c678967faf333ca7646ba2c1d86b2` |
+| [setup/VERIFICATION.md](setup/VERIFICATION.md) | 4457 | `cf0538d7d7eb518a87374bcf09ab46a8ed25cfc58a35c113a2b9623e4ab4ff4b` |
+| [skills/README.md](skills/README.md) | 1837 | `54efaa2ea82bece326cb703695d96616e180a6b876912088cd6184573573aff2` |
+| [sources/ADAPTATIONS.md](sources/ADAPTATIONS.md) | 2130 | `58cd99d436a5e5c1840da2a6286f1ac5e1f17dfc7a028dfab20754be17286d8c` |
+| [sources/GITHUB-SOURCES.md](sources/GITHUB-SOURCES.md) | 4736 | `296f96d3c2b2196187d3d946596374c28d4e546fd967fed6a5d071c5b9aa2a27` |
+| [standards/01-company.md](standards/01-company.md) | 3780 | `f93a8fa8a217700ed69dd86a693cb15f4287a37b31c70abe12881fbdfc395cfe` |
+| [standards/02-workflow.md](standards/02-workflow.md) | 3132 | `64fdb5035fee1be54bcaed728439e347b600d06f55c850245e576170256eae7f` |
+| [standards/03-communication.md](standards/03-communication.md) | 4538 | `d7acfb2948049b5c3ad095bc3e09ecf4bfa3a32b0d43775dce5a5fe31b3da770` |
+| [standards/04-contracts.md](standards/04-contracts.md) | 3504 | `18eb8decbe13df817289cd6c5db08d70329117761486c33b32ae9b67569b30a8` |
+| [standards/05-acceptance.md](standards/05-acceptance.md) | 3214 | `4641b2211e41df59eba023a9dca77a1e174e456fde28ba43b863d03a1893bb49` |
+| [standards/06-memory-recovery.md](standards/06-memory-recovery.md) | 3114 | `8c8e8b73310011a0025991dce7f627f7fe44ba449a34ccf72dd9017713e5c8a1` |
+| [standards/07-capabilities.md](standards/07-capabilities.md) | 2164 | `831af2192fca93a526a4c616a85f61cd4b8a0a22f418ba7fae9d109824a43e8d` |
+| [standards/08-task-tiers.md](standards/08-task-tiers.md) | 5867 | `e8e515d000b20a57b72cac8b4909e782abdfe3405e6a0be23929c1bb65d613e5` |
+| [templates/CHANGE.md](templates/CHANGE.md) | 1703 | `21180c5dbdf9e439d2cdf478ae4003389b0469b44758f01de9f0a49d5e6d83c4` |
+| [templates/HANDOFF.md](templates/HANDOFF.md) | 933 | `054fe972c9a471b1135a5ef90e814c9433392d891e9324f430ad616a96819a9b` |
+| [templates/LOAD-RECEIPT.md](templates/LOAD-RECEIPT.md) | 1140 | `9c071f77cba248710092a6a52bcc70df1eed49d371bc3a1f1195a60818b260f2` |
+| [templates/PROJECT-AGENTS.md](templates/PROJECT-AGENTS.md) | 1300 | `314c7a17b04237457126923f3c78f2dcbdacb57a1b83739a2ec1a886030fc7da` |
 | [templates/PROJECT-CLAUDE.md](templates/PROJECT-CLAUDE.md) | 198 | `91f7616fd03c193b573e109e061fa52793328e69575d60e7328e450353b85982` |
-| [templates/PROJECT.md](templates/PROJECT.md) | 1441 | `8d19411cc512793739a7c0d4c915c81a3c3abb9bd97219bcbbd8b59b500edc4b` |
-| [templates/REPORT.md](templates/REPORT.md) | 1060 | `b5d8ed8ebb7e42795bfc2e52d20c7d735605f0d8b47f5f0892e48850b6bad282` |
-| [templates/RUN.md](templates/RUN.md) | 1116 | `d4a613125ff17c45f07a28d512bcd17994ce4da1d5c56f54284d72f954af70c5` |
-| [templates/STATE.md](templates/STATE.md) | 1276 | `e9b72b90cca77e16011c27079d5bdbcb0b7c330d2add1e1eb3e6f46b3337cce2` |
-| [templates/TASK.md](templates/TASK.md) | 1076 | `6fc867cbd14baa5d55189e0b47d664559eb8b3afbf0088f9014580daf95bd7d9` |
-| [VERSION.md](VERSION.md) | 1517 | `802ee7bbb6c4b88ba5574ad7bf35712670b08f1693b69e72aaeb0913b59fa97c` |
+| [templates/PROJECT.md](templates/PROJECT.md) | 1441 | `57ecd480b905fb792aebbb18787e48279fcb6adb64097277c9570b021ef9e7d1` |
+| [templates/REPORT.md](templates/REPORT.md) | 1060 | `7429abecd9d031d0dcbc46f11e1ae6c8e7ddc933875ce1277ef5f4344ca731eb` |
+| [templates/RUN.md](templates/RUN.md) | 1116 | `a5a5ac3b0a4da9962ee8d1efcdc59852b7bbe3ad5c63015a3f91c693cbcf9df6` |
+| [templates/STATE.md](templates/STATE.md) | 1357 | `9344707bd83936360ff0494dd50f47c6aaaff03e2e37f06576f1ea76a1fb2ee4` |
+| [templates/TASK.md](templates/TASK.md) | 1271 | `57753e6ee6e50b8b6c85c3ff65c6d3133245bd14a2f177c45ee06f5dd01ecd11` |

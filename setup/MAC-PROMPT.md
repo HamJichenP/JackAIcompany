@@ -1,16 +1,16 @@
 # 可貼給 Mac 桌面 Codex 的首次提示
 
-版本：D0.6。
+版本：D0.7。
 
 先在 Mac 取得此私人儲存庫並用 Codex 開啟它，再貼以下內容。這段提示只要求唯讀載入，不授權安裝或啟動。
 
-> 請先確認目前工作目錄是 HamJichenP/JackAIcompany。讀取根目錄 AGENTS.md、00-START-HERE.md、VERSION.md 及 READING-MANIFEST.md，依「Mac 桌面主 Codex 首次接手」完成必讀內容。
+> 請先確認目前工作目錄是 HamJichenP/JackAIcompany。讀取根目錄 AGENTS.md、00-START-HERE.md、VERSION.md 及 READING-MANIFEST.md，先讀 standards/08-task-tiers.md，依本次任務級別與角色讀必要段落，不將整庫注入每個 Agent。
 >
 > 目前維持討論與載入驗收模式。不要安裝工具、修改全域設定、啟動 Agents、建立產品專案或操作正式環境。
 >
 > 請核對文件與版本，能執行靜態校驗時說明方法與結果；沒有實際驗證的項目明確標示未驗證。使用 templates/LOAD-RECEIPT.md 的格式回報實際讀取路徑、版本、角色、模式、缺項與下一步，並回答 setup/VERIFICATION.md 的理解情境。
 >
-> 特別確認：桌面 Codex 與 herdr 控制者分設；架構／前端優先 Claude Code，後端／除錯優先 Codex；指令送達不等於接單；契約改版須凍結與同步；結果不明先核對，不能盲目重派；未跑檢查不能宣稱通過。
+> 特別確認：L／持久背景工作中桌面 Codex 與 herdr 控制者分設，S／M 可合併執行責任；架構／前端優先 Claude Code，後端／除錯優先 Codex；指令送達不等於接單；契約改版須凍結與同步；結果不明先核對，不能盲目重派；未跑檢查不能宣稱通過。
 >
 > 若檔案缺失、路徑無法讀取、版本衝突或能力未知，先列出，不自行猜測。完成載入驗收後，再與我討論 Mac 配置計畫。
 

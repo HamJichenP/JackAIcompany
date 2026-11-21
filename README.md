@@ -1,9 +1,9 @@
 # JackAIcompany
 
-以 Mac 桌面 Codex 為主要入口、herdr 內 Codex 為執行控制者，協調 Claude Code 與 Codex 的技術／產品專案作業規範。
+以 Mac 桌面 Codex 為入口，依任務大小與風險選擇執行者、控制者與審查的技術／產品專案作業規範。
 
-- **版本：D0.6**
-- **狀態：規範草案已文件化；尚未在 Mac 配置或驗證。**
+- **版本：D0.7**
+- **狀態：規範草案已文件化；部署與產品實測以各環境紀錄為準。**
 - 本儲存庫是規範與範本，不是安裝器、連接器或已運行的 AI 公司。
 - 發布本文件包不等於授權安裝工具、啟動 Agents、開發產品或變更正式環境。
 
@@ -12,7 +12,7 @@
 | 讀者／目的 | 入口 |
 | --- | --- |
 | AI 首次接手 | [AGENTS.md](AGENTS.md) → [00-START-HERE.md](00-START-HERE.md) → [必讀清單](READING-MANIFEST.md) |
-| 人工閱讀完整草案 | [DRAFT-D0.6.md](DRAFT-D0.6.md)（依分章來源組合的閱讀版） |
+| 人工閱讀完整草案 | [DRAFT-D0.7.md](DRAFT-D0.7.md)（依分章來源組合的閱讀版） |
 | Mac 首次交接 | [Mac 載入步驟](setup/MAC-BOOTSTRAP.md)、[可貼給 Mac Codex 的提示](setup/MAC-PROMPT.md) |
 | Agent 職責及位置 | [角色索引](roles/README.md) |
 | 桌面與 herdr 通訊 | [通訊協定](standards/03-communication.md) |
@@ -20,7 +20,17 @@
 | 規範及 Harness 驗證 | [驗證規範](setup/VERIFICATION.md) |
 | 新產品專案 | [專案入口範本](templates/PROJECT-AGENTS.md)、[專案簡報](templates/PROJECT.md) |
 
-## 第一版分工
+## 依任務分級
+
+| 等級 | 預設編制 |
+| --- | --- |
+| S：一般文案、純樣式等低風險且不改行為 | 一位執行者＋必要自檢 |
+| M：功能、一般 bug、配置／規則調整 | 一位執行者＋新獨立審查階段 |
+| L：跨元件協作或高影響未知 | 獨立控制者＋必要開發者＋獨立審查 |
+
+詳細邊界與風險升級以 [任務分級](standards/08-task-tiers.md) 為準；既有專案較嚴格的 gate 保留，背景持久執行仍走已驗證通道。按需讀文件、用短交接和事件追蹤減少重複上下文，實際省幅須另量測。
+
+## 啟用角色時的分工
 
 - 主 Codex：Mac 桌面入口；需求、正式規格、授權、產品取捨與交付。
 - 執行控制者：herdr 內的獨立 Codex；派工、總狀態、成果回收、整合與檢查。

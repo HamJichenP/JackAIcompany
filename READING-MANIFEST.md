@@ -1,14 +1,14 @@
 # 角色與階段必讀清單
 
-版本：D0.6。入口：[AGENTS.md](AGENTS.md)、[00-START-HERE.md](00-START-HERE.md)、[VERSION.md](VERSION.md)。
+版本：D0.7。入口：[AGENTS.md](AGENTS.md)、[00-START-HERE.md](00-START-HERE.md)、[VERSION.md](VERSION.md)。
 
-這是必讀路由，不是全部文件自動載入的宣稱。先確定角色及階段，再實際閱讀。重要資訊缺失或版本衝突時停止受影響執行。產品專案以其固定基準為準。
+先讀 [任務分級](standards/08-task-tiers.md)，確定 S／M／L 與實際啟用角色。本表是相關章節定位，不是一律全章載入；按任務風險、階段讀必要段落，未變規則不重讀，動態依據仍須核對。重要資訊缺失或版本衝突時停止受影響執行。產品專案以其固定基準為準。
 
 ## 角色
 
-| 角色 | 必讀規範 | 角色入口 |
+| 實際啟用角色 | 涉及時定位的規範 | 角色入口 |
 | --- | --- | --- |
-| Mac 桌面主 Codex 首次接手 | [公司](standards/01-company.md)、[流程](standards/02-workflow.md)、[通訊](standards/03-communication.md)、[契約](standards/04-contracts.md)、[驗收](standards/05-acceptance.md)、[恢復](standards/06-memory-recovery.md)、[能力](standards/07-capabilities.md) | [director](roles/director.md) |
+| Mac 桌面主 Codex | [公司](standards/01-company.md)、[流程](standards/02-workflow.md)、[通訊](standards/03-communication.md)、[契約](standards/04-contracts.md)、[驗收](standards/05-acceptance.md)、[恢復](standards/06-memory-recovery.md)、[能力](standards/07-capabilities.md) | [director](roles/director.md) |
 | herdr 控制者 | 公司、流程、通訊、契約、驗收、恢復、能力（同上連結） | [coordinator](roles/coordinator.md) |
 | 架構提案者 | 公司、流程、契約、能力；相關專案現況與決策 | [architect](roles/architect.md) |
 | 前端／後端開發者 | 公司、流程、契約、驗收、能力；任務、依據與適用恢復規則 | [frontend](roles/frontend.md)、[backend](roles/backend.md) |
@@ -30,6 +30,6 @@
 
 ## 載入驗收
 
-使用[載入回報範本](templates/LOAD-RECEIPT.md)，記錄實讀路徑、版本、角色、模式、授權、缺項與下一步；完成[理解情境](setup/VERIFICATION.md)。校驗依 [CHECKSUMS.md](CHECKSUMS.md)，其結果不等於理解或 Runtime 通過。
+首次採用、角色／契約變動或恢復時，按需使用[載入回報範本](templates/LOAD-RECEIPT.md)記錄實讀路徑、版本、角色、模式、授權、缺項與下一步；S 可用短紀錄。首次部署與安全機制變動仍完成適用的[理解／行為情境](setup/VERIFICATION.md)，不為一般任務重跑無關驗證。校驗依 [CHECKSUMS.md](CHECKSUMS.md)，其結果不等於理解或 Runtime 通過。
 
-[完整閱讀版](DRAFT-D0.6.md)用於人工全覽；分章是維護來源。按角色逐步讀取，避免把整個長文預先注入每個 Agent。
+[完整閱讀版](DRAFT-D0.7.md)用於人工全覽；分章是維護來源。按角色逐步讀取，避免把整個長文預先注入每個 Agent。

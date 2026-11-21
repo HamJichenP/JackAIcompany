@@ -1,6 +1,6 @@
 # Agent 職責與位置
 
-版本：D0.6。所有位置都是設計，尚未部署。
+版本：D0.7。角色位置是設計；是否已部署依各環境實際證據，先按 [任務分級](../standards/08-task-tiers.md) 選編制。
 
 ```mermaid
 flowchart TD
@@ -25,8 +25,8 @@ flowchart TD
 | 審查者 | herdr，新工作階段 | 候選版本 worktree | [reviewer](reviewer.md) |
 | UI 驗證者 | 可由審查者兼任 | 測試網站與證據目錄 | [ui-verifier](ui-verifier.md) |
 
-初期不常駐大量角色。開發期預設最多兩個開發工作階段，其他按階段啟動；整體上限由專案設定。角色是責任，Agent 是實際工作階段，模型另行記錄。
+下圖及角色表呈現 L／背景協作時的完整關係；S 單人、M 執行者加獨立審查，不必開整套角色。初期不常駐大量角色。開發期預設最多兩個開發工作階段，其他按階段啟動；整體上限由專案設定。角色是責任，Agent 是實際工作階段，模型另行記錄。
 
-實際 session、pane、Agent 名稱及任務對應以運行時回傳值記錄，不硬編碼焦點或 ID。主 Codex 與控制者分設，桌面到 herdr 的連接尚待驗證；本機連接層不是 AI 決策者。
+實際 session、pane、Agent 名稱及任務對應以運行時回傳值記錄，不硬編碼焦點或 ID。需要控制者時主 Codex 與其分設，桌面到 herdr 的連接須查實際驗證；本機連接層不是 AI 決策者。
 
 每個 Agent 先按[必讀清單](../READING-MANIFEST.md)載入，再接任務。來源及技能分工見[資源清單](../sources/GITHUB-SOURCES.md)。

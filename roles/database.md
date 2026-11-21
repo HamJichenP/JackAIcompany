@@ -1,6 +1,6 @@
 # 資料庫專項
 
-版本：D0.6。範圍：按任務與實際資料選 Codex／Claude Code，不常駐。
+版本：D0.7。範圍：按任務與實際資料選 Codex／Claude Code，不常駐。
 
 使用獨立任務 worktree 與已識別的測試資料庫。處理 Schema、查詢、索引、遷移、權限及資料一致性。先確認來源、環境、授權及既有 migration。
 
