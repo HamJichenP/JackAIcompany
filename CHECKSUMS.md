@@ -1,16 +1,25 @@
-# D0.7 文件校驗清單
+# D0.7 文件與 Mac 本機 profile 校驗清單
 
-本清單記錄 UTF-8／LF 檔案的 SHA-256；不包含本清單自身。雜湊一致只證明內容版本，不證明模型理解、權限有效或 Runtime 通過。規範更新後重新產生；來源 commit 另由 Git 取得。
+本清單記錄 UTF-8／LF 檔案的 SHA-256；不包含本清單自身。雜湊一致只證明內容版本，不證明模型理解、權限有效或 Runtime 通過。D0.7 基礎規範與明確採用的本機 profile 分開識別；來源 commit 另由 Git 取得。
 
 | 檔案 | 位元組 | SHA-256 |
 | --- | ---: | --- |
 | [00-START-HERE.md](00-START-HERE.md) | 2554 | `d4fab5c21201ccff732f2337c7711cb9ace83b103865aa2108b386134efe7f7a` |
-| [AGENTS.md](AGENTS.md) | 2288 | `cd16e5332a78f5a917902fd9390ea3102f53eb364bcea85af8923a6fa298b71f` |
+| [AGENTS.md](AGENTS.md) | 2734 | `9985340a9cba62f523ae1e7b2d4aa495ee9bdacccd7332bd53ad5139ed8102c0` |
 | [CLAUDE.md](CLAUDE.md) | 186 | `095760ce80db32992d1789b0b99f46c2f5692e2f12e25e146e251d1497fd8558` |
 | [DRAFT-D0.7.md](DRAFT-D0.7.md) | 70847 | `4ca80b1a07d67f0572fad0d515977c8fcde81cfd1041cffe59dd85a2d7319e71` |
 | [READING-MANIFEST.md](READING-MANIFEST.md) | 3204 | `ab27d98ae0dba601f3a457de4dc2f2e3f6339e71c7ea0f61c465b1086ba085cd` |
-| [README.md](README.md) | 6853 | `450d77fb73d5dcbf3f37188ca2fb80ee061708d4f71a984d011a295a83f2a6c0` |
+| [README.md](README.md) | 7508 | `80636e5dd5021b5ccb01dc5c73b7cb6ccadbdd83700033908bb3e5079f32ab69` |
 | [VERSION.md](VERSION.md) | 2388 | `35b54834d6b88f695047109e06f25d949ea0c55944dbff516c2bd97d99ac08be` |
+| [profiles/mac-local/README.md](profiles/mac-local/README.md) | 4361 | `0dfcaefc6fa6b3210d49b5b4815dad94cd6a9cbe06533e64915fa83d7812a85e` |
+| [profiles/mac-local/UPSTREAM-PSTACK-LICENSE.txt](profiles/mac-local/UPSTREAM-PSTACK-LICENSE.txt) | 1067 | `bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e` |
+| [profiles/mac-local/VERIFICATION.md](profiles/mac-local/VERIFICATION.md) | 3508 | `e04c9e3777c2fa7ada424d61a87c8e67c3c762da07138e7ad6728c51591ddd6a` |
+| [profiles/mac-local/ai-company/SKILL.md](profiles/mac-local/ai-company/SKILL.md) | 10481 | `e7bc89d8475ae641a885dc0aea7e9f95ed66d7b65da6c18e169d767c94d30d2b` |
+| [profiles/mac-local/ai-company/references/batch-verification.md](profiles/mac-local/ai-company/references/batch-verification.md) | 4690 | `5b3a62155372e2aa070293599fa34593542787f6a17b3e480169bd88641278be` |
+| [profiles/mac-local/ai-company/references/engineering-methods.md](profiles/mac-local/ai-company/references/engineering-methods.md) | 10151 | `b5969706e8b15f1e6cc94ee2f41db4a91a5bcbe7726cbe9d5880162f41248ca1` |
+| [profiles/mac-local/ai-company/references/runtime-control.md](profiles/mac-local/ai-company/references/runtime-control.md) | 7189 | `f6cdaf504f4e1829d3ff989c342e7ace6b9d9000427b081086c8c4a5fd07e1f1` |
+| [profiles/mac-local/entries/AGENTS.md](profiles/mac-local/entries/AGENTS.md) | 2513 | `c3989aa4fd1e96861e7ecfe8593ec78115bf390f2decab327403b8654a02e1cb` |
+| [profiles/mac-local/entries/CLAUDE.md](profiles/mac-local/entries/CLAUDE.md) | 2513 | `c3989aa4fd1e96861e7ecfe8593ec78115bf390f2decab327403b8654a02e1cb` |
 | [roles/README.md](roles/README.md) | 2083 | `2dd81ec09b592c5df9ee24416d7630dd5f2e51cf2427634702cb762a6b9e6d7a` |
 | [roles/architect.md](roles/architect.md) | 870 | `2bd8b6d133026a8ee30b8df5a925ff2a634a2aa6c2517f68517d79fb533c7bb0` |
 | [roles/backend.md](roles/backend.md) | 1121 | `2fc4b2cbaeba80bb0b5e3858aea3c7af2caf0b95683fdfa82ecb64a9597047e3` |

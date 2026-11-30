@@ -4,7 +4,7 @@
 
 - **版本：D0.7**
 - **狀態：規範草案已文件化；單一 Mac 部署已完成限定驗收，範圍見下方紀錄。**
-- README 更新：2026-11-23（Asia/Taipei）；規範版本維持 D0.7。
+- README 更新：2026-11-30（Asia/Taipei）；規範版本維持 D0.7，本機有效政策另以 profile 保存。
 - 本儲存庫是規範與範本，不是安裝器、連接器或已運行的 AI 公司。
 - 發布本文件包不等於授權安裝工具、啟動 Agents、開發產品或變更正式環境。
 
@@ -13,6 +13,7 @@
 | 讀者／目的 | 入口 |
 | --- | --- |
 | AI 首次接手 | [AGENTS.md](AGENTS.md) → [00-START-HERE.md](00-START-HERE.md) → [必讀清單](READING-MANIFEST.md) |
+| 已採用 Mac 本機公司政策的 Codex／Claude Code | [本機 profile 與六項工程方法](profiles/mac-local/README.md)；依有效授權及部署紀錄採用 |
 | 人工閱讀完整草案 | [DRAFT-D0.7.md](DRAFT-D0.7.md)（依分章來源組合的閱讀版） |
 | Mac 首次交接 | [Mac 載入步驟](setup/MAC-BOOTSTRAP.md)、[可貼給 Mac Codex 的提示](setup/MAC-PROMPT.md) |
 | Agent 職責及位置 | [角色索引](roles/README.md) |
@@ -59,7 +60,7 @@
 
 以下摘要來自一個已部署的 Mac 環境，原始採證與獨立驗收報告由該環境保存；本儲存庫提供規範與範本，背景 runtime 及電源元件另行部署。
 
-此參考環境仍採固定 D0.6 commit `1e841b4faa5cfce8fdae6d493777b829cb9e1d1a` 加上 `LOCAL-TIERING-1` 適配。GitHub 的 D0.7 文件更新不會自動遷移既有規範、原生技能或服務。
+此參考環境仍採固定 D0.6 commit `1e841b4faa5cfce8fdae6d493777b829cb9e1d1a`，目前有效補充為 `LOCAL-SOLO-BATCH-1`、`LOCAL-HERDR-LAYOUT-1` 與 `LOCAL-ENGINEERING-METHODS-1`，詳見 [Mac 本機 profile](profiles/mac-local/README.md)。平常單一 Codex 開發與自檢，使用者明確交接才啟動公司驗證；S／M／L 決定範圍與交接後強度。新工程方法按任務載入，不需專用指令。GitHub 文件更新與 profile 發表不會自動遷移既有規範、原生技能、在途任務或服務；上方 D0.7 原分級流程的啟動時機，在此已採用 profile 的環境由有效補充政策取代。
 
 | 能力 | 已完成的環境驗證 |
 | --- | --- |
