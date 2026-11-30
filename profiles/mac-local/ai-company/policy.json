@@ -1,0 +1,12 @@
+{
+  "schema": "company-workflow-policy-v1",
+  "revision": "LOCAL-ENGINEERING-WORKFLOW-2",
+  "parent_policy": "LOCAL-SOLO-BATCH-1",
+  "max_repair_rounds": 3,
+  "initial_review_counts_as_repair_round": false,
+  "ask_after_same_failure_rounds_without_new_evidence_or_plan": 2,
+  "on_limit": "held_for_user",
+  "on_blocker": "preserve_and_ask_user",
+  "effective_scope": "new tasks or explicit version handoff; preserve existing counters and historical decisions",
+  "enforcement": "shared instructions and the existing single-writer batch record; no daemon gate added"
+}

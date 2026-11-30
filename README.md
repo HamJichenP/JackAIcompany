@@ -13,7 +13,7 @@
 | 讀者／目的 | 入口 |
 | --- | --- |
 | AI 首次接手 | [AGENTS.md](AGENTS.md) → [00-START-HERE.md](00-START-HERE.md) → [必讀清單](READING-MANIFEST.md) |
-| 已採用 Mac 本機公司政策的 Codex／Claude Code | [本機 profile 與六項工程方法](profiles/mac-local/README.md)；依有效授權及部署紀錄採用 |
+| 已採用 Mac 本機公司政策的 Codex／Claude Code | [本機 profile、工程流程與3輪上限](profiles/mac-local/README.md)；依有效授權及部署紀錄採用 |
 | 人工閱讀完整草案 | [DRAFT-D0.7.md](DRAFT-D0.7.md)（依分章來源組合的閱讀版） |
 | Mac 首次交接 | [Mac 載入步驟](setup/MAC-BOOTSTRAP.md)、[可貼給 Mac Codex 的提示](setup/MAC-PROMPT.md) |
 | Agent 職責及位置 | [角色索引](roles/README.md) |
@@ -21,6 +21,17 @@
 | GitHub 專案與 skills | [來源與採用清單](sources/GITHUB-SOURCES.md)、[自訂 skills 設計](skills/README.md) |
 | 規範及 Harness 驗證 | [驗證規範](setup/VERIFICATION.md) |
 | 新產品專案 | [專案入口範本](templates/PROJECT-AGENTS.md)、[專案簡報](templates/PROJECT.md) |
+
+## Mac profile 的最新工程流程
+
+已明確採用本機 profile 的環境，2026-11-30 新補充版本為 **LOCAL-ENGINEERING-WORKFLOW-2**；詳見 [共用入口與啟用範圍](profiles/mac-local/README.md)。Codex／Claude Code 讀同一份來源，使用者自然語言交辦，按任務載入：
+
+- **優先方法**：correct防重犯、blast-radius修正影響、interrogate找反例、局部TDD與完整修錯流程。
+- **效率**：交接後控制者統一追蹤，短交接包、安全批次只讀核對、固定證據工具、精確承接未變項與用量記錄。
+- **最多3輪**：初審不計；同一項實質修正＋獨立複驗累計最多3輪。缺授權、契約衝突、必要能力不可用，或兩輪同類失敗且沒有新證據／可驗證方案時，提早保存並問使用者。第3輪仍失敗保留待決策、依賴受阻，不另計新額度。
+- **按需啟用**：專案驗證技能建立／維護與形式驗證，只有相符任務及授權才使用。
+
+本版指引、兩端同源入口與共用工具已完成作者自檢，**待公司獨立驗證；未完成本版新的兩端原生行為實測或量得效率省幅**。先前六項方法第6輪通過屬舊來源與7輪歷史，見 [分版驗證摘要](profiles/mac-local/VERIFICATION.md)。派工、授權、獨立驗收、單一寫入者及原有安全關卡保留；Git發表與自檢不等於公司驗收或自動部署。
 
 ## 依任務分級
 
@@ -60,7 +71,7 @@
 
 以下摘要來自一個已部署的 Mac 環境，原始採證與獨立驗收報告由該環境保存；本儲存庫提供規範與範本，背景 runtime 及電源元件另行部署。
 
-此參考環境仍採固定 D0.6 commit `1e841b4faa5cfce8fdae6d493777b829cb9e1d1a`，目前有效補充為 `LOCAL-SOLO-BATCH-1`、`LOCAL-HERDR-LAYOUT-1` 與 `LOCAL-ENGINEERING-METHODS-1`，詳見 [Mac 本機 profile](profiles/mac-local/README.md)。平常單一 Codex 開發與自檢，使用者明確交接才啟動公司驗證；S／M／L 決定範圍與交接後強度。新工程方法按任務載入，不需專用指令。GitHub 文件更新與 profile 發表不會自動遷移既有規範、原生技能、在途任務或服務；上方 D0.7 原分級流程的啟動時機，在此已採用 profile 的環境由有效補充政策取代。
+此參考環境仍採固定 D0.6 commit `1e841b4faa5cfce8fdae6d493777b829cb9e1d1a`，目前有效補充為 `LOCAL-SOLO-BATCH-1`、`LOCAL-HERDR-LAYOUT-1` 、`LOCAL-ENGINEERING-METHODS-1` 與 `LOCAL-ENGINEERING-WORKFLOW-2`，詳見 [Mac 本機 profile](profiles/mac-local/README.md)。平常單一 Codex 開發與自檢，使用者明確交接才啟動公司驗證；S／M／L 決定範圍與交接後強度。新工程流程與按需驗證能力按任務載入，不需專用指令；新批次最多3輪、卡住提早詢問。GitHub 文件更新與 profile 發表不會自動遷移既有規範、原生技能、在途任務或服務；上方 D0.7 原分級流程的啟動時機，在此已採用 profile 的環境由有效補充政策取代。
 
 | 能力 | 已完成的環境驗證 |
 | --- | --- |

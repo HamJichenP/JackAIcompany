@@ -1,34 +1,51 @@
-# Mac 本機公司政策與共用工程方法
+# Mac 本機公司政策與共用工程流程
 
-更新：2026-11-30（Asia/Taipei）。這是既有 Mac 環境經使用者授權採用的本機 profile，與 D0.7 基礎規範分開保存。它也適用該環境仍固定 D0.6 的情況；不移動固定 checkout，不因 Git 更新自動安裝、升級或改變在途任務。
+更新：2026-11-30（Asia/Taipei）。補充版本 **LOCAL-ENGINEERING-WORKFLOW-2**。這是經使用者授權採用的 Mac profile，與D0.7核心分開維護；固定D0.6環境亦可在有效授權內採用，不移動固定checkout或自動遷移在途工作。
 
-## 有效政策與優先順序
+## 有效規則
 
-使用者有效指示、環境限制、專案較嚴格關卡及既有授權維持。已明確採用本 profile 的任務，依下列本機政策補充原基準；未採用的環境先核對授權與部署，不自行切換。
+- `LOCAL-SOLO-BATCH-1`：平常單一Codex開發、自檢，成果待公司驗證；使用者明確休息／交給公司檢查，才驗當前明確批次。S／M／L決定範圍與交接後必要編制，不自動派工。
+- `LOCAL-ENGINEERING-WORKFLOW-2`：新批次最多**3輪實質修正＋獨立複驗**，初審不計；持久計數、不因換名稱／聊天／模型重設。缺授權、契約衝突、必要能力不可用，或兩輪同類失敗且無新證據／可驗證方案時，提早保存並問使用者。第3輪仍失敗保留待決策、依賴受阻。普通已授權可解問題自行處理，提問一次附原因、已試方法、影響、選項及建議。詳見 [批次規則](ai-company/references/batch-verification.md) 與 [機器可讀預設](ai-company/policy.json)。
+- `LOCAL-HERDR-LAYOUT-1`：同批沿用工作分頁，角色有立即任務才開；依管理歸屬、交付／釋放及真實程序證據復用／回收，不動在途、未知或使用者保留角色。詳見 [背景規則](ai-company/references/runtime-control.md)。
+- 授權、正式契約、獨立驗收、單一寫入者、高風險決策及原有安全／機械關卡維持。舊7輪與第6輪通過保留當時版本歷史；明確遷移至3輪仍沿原計數，不再領3輪。
 
-| 政策 | 內容與入口 |
+## 按任務讀取
+
+公司任務先讀 [共用SKILL.md](ai-company/SKILL.md)，再選需要的參考，不一次載入全套：
+
+| 情境 | 入口與採用程度 |
 | --- | --- |
-| `LOCAL-SOLO-BATCH-1` | 平常由目前聊天的單一 Codex 開發與必要自檢；使用者明確休息／交給公司檢查才啟動當前明確批次的公司驗證。S／M／L 決定範圍與交接後編制，不因分級自動派工。見 [共用技能](ai-company/SKILL.md)。 |
-| 持久7輪與原驗收 | 初審不是修正輪；每個可獨立驗收項目最多7輪實質修正＋獨立複驗。換聊天／run／模型不歸零，第7輪失敗保留跳過、依賴受阻。高風險先由使用者具體決定，必要能力受阻保留未驗證。見 [批次規則](ai-company/references/batch-verification.md)。 |
-| `LOCAL-HERDR-LAYOUT-1` | 同批沿用工作分頁，角色有立即任務才開；復用與回收均先確認管理、交付／釋放、保留及前後景程序。新批審查用獨立原生上下文。見 [背景與窗格規則](ai-company/references/runtime-control.md)。 |
-| `LOCAL-ENGINEERING-METHODS-1` | 根因與共同假設驗證、行為測試、契約型別、可重複執行、效能量測、逐單位驗證。按任務採用，不擴張派工、授權、費用或驗收。見 [六項方法](ai-company/references/engineering-methods.md)。 |
+| 根因、行為測試、契約、重放恢復、效能、小步驗證 | [原六項方法](ai-company/references/engineering-methods.md)，保留並補充新流程 |
+| bug／回歸、便宜局部測試 | [修錯與TDD](ai-company/references/bug-fix.md)，原版TDD／bug-fix playbook的公司適配 |
+| 修改影響其他路徑或狀態 | [blast-radius](ai-company/references/blast-radius.md)，驗證關鍵假設與回歸 |
+| 同類錯誤反覆發生 | [correct](ai-company/references/prevent-recurrence.md)，優先可執行防護，文件最後 |
+| 已明確交接的獨立審查 | [interrogate](ai-company/references/adversarial-review.md)，找反例、實際證明、合併根因，由開發者修正 |
+| 批次核對／封存／用量 | [效率與固定工具](ai-company/references/efficient-execution.md)，短摘要、完整證據及精確承接 |
+| 缺專案驗證路徑、驗證地圖過期或重要狀態性質 | [按需驗證技能／形式驗證](ai-company/references/verification-skills.md)，任務符合且有授權才建立、維護及實跑 |
 
-## Codex 與 Claude Code 的使用方式
+原版自動模型面板、委派、Cursor工具、無上限loop、自動PR／合併／改CI或服務均依公司原規則適配，不從外部技能取得新授權。按需程序已文件化，尚未替所有專案生成驗證技能、安裝形式工具或取得其驗收。
 
-公司任務由原生 `ai-company` 技能入口讀取相同的共用來源，再按任務讀工程參考。使用者照常用自然語言交辦，不需要 `/tdd`、`/poteto-mode` 或額外選模式；需要便宜局部失敗案例時才採先測再修，不要求所有任務採完整 TDD。
+## Codex與Claude Code共用方式
 
-這份 Git 套件保留 SKILL.md 與相對參考的結構，並附上已測入口的 [Codex AGENTS.md 範本](entries/AGENTS.md) 與 [Claude CLAUDE.md 範本](entries/CLAUDE.md)，供經授權的環境核對及配置。入口先讀專案限制與共用技能，再依任務實讀工程參考；讀規則與受其限制的操作分階段。Codex／Claude Code 的原生入口、登入、權限及共用連結仍須各自確認；Git clone 或文件校驗不代表已安裝、已載入或已驗收。此目錄不提供自動安裝器，也不啟用原版 pstack。
+兩端原生 `ai-company` 入口路由到同一份共用來源；使用者自然語言交辦，不需 `/tdd`、`/poteto-mode` 或額外選模式。附 [Codex AGENTS.md](entries/AGENTS.md) 與 [Claude CLAUDE.md](entries/CLAUDE.md) 範本。`~/`表示部署者家目錄，Work路徑是此profile慣例，須依實際部署核對。
 
-檔案中的 `~/` 表示部署者的實際家目錄；`Work` 路徑是此 Mac profile 的慣例。使用前以該環境的有效部署紀錄核對公司標準庫、runtime 與實際技能位置，不能用路徑範例猜控制者身分或接管。此發表版本只將安裝來源的個人家目錄前綴轉為 `~/`；工程與控制規則保持原意。
+Git套件保留共用技能、相對參考與腳本結構。採用前確認兩端原生連結、Python3（本版工具以Python3.9標準庫測試）、登入與權限；沒有自動安裝器。Git clone或靜態校驗不代表已安裝、模型已遵循或完成獨立驗收。
 
-## 來源與驗證範圍
+## 共用證據工具
 
-六項工程方法參考 pstack 0.15.49，固定來源及 MIT 標示見 [工程指引](ai-company/references/engineering-methods.md#固定來源與適配)。只採用精選方法，不導入其自動派工、模型配置、自主循環、合併或清除註解流程。
+[company_evidence.py](ai-company/scripts/company_evidence.py) 以Python標準庫提供policy、snapshot、verify、compare及metrics；不用外部套件，不操作Git、網路、程序、公司STATE或輪次。輸入／輸出限制於明確專案根，拒絕越界、symlink與覆寫證據；原子暫存位於同一已授權輸出目錄。模型仍負責範圍、例外、動態控制與驗收判斷。
 
-上游作者為 Lauren Tan；保留固定來源的 [MIT 版權與授權聲明](UPSTREAM-PSTACK-LICENSE.txt)。轉用適配方法文件時一併保留來源及此聲明；本聲明對應上游 pstack，公司的原規範與既有授權範圍維持。
+從儲存庫根可查看預設及執行工具自檢：
 
-實際驗證結果與限制見 [驗證摘要](VERIFICATION.md)。原始用戶端輸出、session、個人路徑與完整對話留在本機；此庫只保存必要的規範與摘要。單次有限情境實測不等於保證模型在所有未來任務遵守，也不代表新增 daemon 機械攔截。
+```sh
+python3 -B profiles/mac-local/ai-company/scripts/company_evidence.py policy
+python3 -B -m unittest discover -s profiles/mac-local/tests -v
+```
 
-## 更新與停用
+快照／核對範例以實際授權檔案集合及已建立的證據父目錄執行，詳見 [操作與用量口徑](ai-company/references/efficient-execution.md)。`verify`只證明列入檔案的bytes／mode／SHA符合；`compare`只比較快照；`metrics`只加總提供的正規化用量，不證明全機用量、帳單或行為驗收。私人原始證據留本機，發布只選規範、工具與如實摘要。
 
-依該環境的有效授權、安裝前備份、實際檔案雜湊及變更紀錄，先核對後續修改與在途工作，再處理工程指引及其入口引用。派工、授權、獨立驗收、持久7輪及原有安全關卡保留；回復時只處理已核准的本機補充範圍，不能以舊整份備份覆蓋後續合法修改，也不回退固定規範庫。Git 文件更新本身不執行升級或停用。
+## 來源、驗證與更新
+
+精選方法固定參考pstack **0.15.49**／commit `4d5593ed7f5d978ab643800443aad3d8c131d289`，各參考文件列原始路徑與公司適配。上游作者Lauren Tan，[MIT版權與授權聲明](UPSTREAM-PSTACK-LICENSE.txt)隨包保留；公司的原規範與授權範圍維持。
+
+本版與前版結果分開見 [驗證摘要](VERIFICATION.md)。本版已作者自檢／待公司驗證，未宣稱完成新的兩端原生行為實測、全域機械攔截或量得省幅。既有7輪歷史與新3輪預設不可混算。更新或回復前確認備份、版本、實際內容與後續合法修改，只處理授權差異，不用舊整份metadata覆蓋新狀態，不自動恢復舊run或部署。

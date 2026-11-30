@@ -1,6 +1,6 @@
 # 本機背景通道與恢復
 
-背景委託、控制、恢復或部署維護時讀取。新公司驗證必須有使用者明確交接；既有任務的查詢、安全暫停／取消及已授權維護仍可按原授權執行，一般開發不因分級自啟公司。policy_id=`LOCAL-SOLO-BATCH-1`，取代 LOCAL-TIERING-1 的啟動時機，保留 S／M／L 與本文件安全機制。每次背景委託在既有 instructions／任務單附 policy_id、phase=company_verification、tier、理由、技能絕對路徑、使用者交接指令與批次紀錄路徑，以及 max_repair_rounds=7、repair_round、round_phase、stop_on_high_risk=true；不新增或刪減 Bridge 必填欄位。控制者接新委託先讀目前共用技能與 references/batch-verification.md，核對候選、授權、獨立審查、持久輪次及停止條件。高風險或第7輪仍失敗的項目保存待使用者；跳過及依賴受阻不是完成。既有 run 不自動改政策、清輪次或恢復；在途工作先到安全點保存與確認再採新政策。
+背景委託、控制、恢復或部署維護時讀取。新公司驗證必須有使用者明確交接；既有任務的查詢、安全暫停／取消及已授權維護仍可按原授權執行，一般開發不因分級自啟公司。policy_id=`LOCAL-SOLO-BATCH-1`，取代 LOCAL-TIERING-1 的啟動時機，保留 S／M／L 與本文件安全機制。每次背景委託在既有 instructions／任務單附 policy_id、phase=company_verification、tier、理由、技能絕對路徑、使用者交接指令與批次紀錄路徑，以及 max_repair_rounds=3、repair_round、round_phase、stop_on_high_risk=true；不新增或刪減 Bridge 必填欄位。新批次採 LOCAL-ENGINEERING-WORKFLOW-2／3輪，既有批次只依明確版本交接遷移且不清計數。控制者接新委託先讀目前共用技能與 references/batch-verification.md，核對候選、授權、獨立審查、持久輪次及停止條件。卡住提早詢問；高風險需新決策或第3輪仍失敗的項目保存待使用者；跳過及依賴受阻不是完成。既有 run 不自動改政策、清輪次或恢復；在途工作先到安全點保存與確認再採新政策。
 
 ## Herdr 窗格配置與收尾（LOCAL-HERDR-LAYOUT-1）
 

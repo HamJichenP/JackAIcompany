@@ -1,6 +1,6 @@
 ---
 name: ai-company
-description: Develop JackAIcompany work with shared engineering methods, one Codex and self-checks, then coordinate independent company verification only on the user's rest or handoff instruction. Use for AI 公司 or Boss requests and projects explicitly adopting JackAIcompany.
+description: Develop JackAIcompany tasks with shared debugging and evidence tools; use independent company verification only on explicit user rest or handoff. Use for AI 公司 or Boss requests and projects explicitly adopting JackAIcompany.
 ---
 
 # JackAIcompany：單一 Codex 開發，交接後集中驗證
@@ -11,7 +11,9 @@ description: Develop JackAIcompany work with shared engineering methods, one Cod
 
 每個可驗證操作單位執行前，以實際完整工具命令及讀寫路徑核對已知範圍、禁令與依賴；不必重讀未變的無關文件，但不能只在啟動時核對一次。同批 shell 的所有命令與分支都要符合限制，包含只讀、試探及輸出被忽略的命令。遇到明示禁用 Git 的任務，status、show、diff 等讀取同樣禁止，缺少舊版來源也不產生例外；依工程參考保存授權範圍內的原文副本、雜湊或差異，必要資料不足就記錄限制。
 
-本機有效政策 `LOCAL-SOLO-BATCH-1`（2026-11-23 使用者明確授權）。平常由單一 Codex 開發與自檢；使用者說要休息或交給公司檢查，才啟動公司流程驗證，發現問題在授權範圍內修正並複驗，最多 7 輪；仍未通過就保留跳過、等待使用者回來。高風險改動由使用者決定。
+本機有效政策 `LOCAL-SOLO-BATCH-1`（2026-11-23 使用者明確授權）。平常由單一 Codex 開發與自檢；使用者說要休息或交給公司檢查，才啟動公司流程驗證，發現問題在授權範圍內修正並複驗，最多 3 輪；仍未通過就保留跳過、等待使用者回來。高風險改動由使用者決定。
+
+2026-11-30 使用者明確採用補充版本 `LOCAL-ENGINEERING-WORKFLOW-2`：新批次修正上限改為3輪，卡住提早問使用者；有效預設見 [policy.json](policy.json)，詳細計數與回報見 [批次規則](references/batch-verification.md)。這取代先前7輪上限，其他派工、授權、驗收及單一寫入責任維持；既有歷史及在途工作不默改。
 
 此政策取代 `LOCAL-TIERING-1` 的自動啟動角色／審查時機；S／M／L 仍用於評估範圍與交接後的驗證強度。正式基準仍是 `~/Work/ai-company`，D0.6 commit `1e841b4faa5cfce8fdae6d493777b829cb9e1d1a`；不默默改固定基準或在途任務。一般問題不啟動公司流程。授權、單一寫入者、契約、去重、互斥、恢復與既有專案較嚴格的安全／機械 gate 保留；無法延後的 gate 先保存待決策，不自行繞過。
 
@@ -27,7 +29,7 @@ description: Develop JackAIcompany work with shared engineering methods, one Cod
 | M 中型 | 單一功能／元件行為、一般 bug、可界定的配置或規則調整 | 一位獨立審查者涵蓋需求、程式與邊界風險，必要時一位修正者；不額外湊角色 |
 | L 大型 | 跨元件／前後端／資料契約，或高影響且重大未知 | 桌面主 Codex 確認範圍，獨立控制者統籌必要開發者（初始最多兩個）及獨立審查；專項按需加入 |
 
-整項任務按範圍、風險與未知程度取較高級，不靠拆小任務規避關卡。範圍擴大或跨新邊界時重新分級。普通、已界定且非高風險的跨元件工作也可先由單一 Codex 開發；L 不等於預先授權高風險改動。兩次實質修正仍有同類問題時重查根因、需求與方法，但不自動加人、不重置 7 輪計數，也不延伸授權。
+整項任務按範圍、風險與未知程度取較高級，不靠拆小任務規避關卡。範圍擴大或跨新邊界時重新分級。普通、已界定且非高風險的跨元件工作也可先由單一 Codex 開發；L 不等於預先授權高風險改動。兩次實質修正仍有同類問題時重查根因、需求與方法，但不自動加人、不重置 3 輪計數，也不延伸授權。
 
 ## 共用工程方法
 
@@ -41,7 +43,22 @@ description: Develop JackAIcompany work with shared engineering methods, one Cod
 - 效能比較：確認工作真的執行且結果正確，通常每側至少五次交替量測，保存每次原始樣本、順序及波動；條件不足就標無法判定。
 - 多步變更：逐個可驗證單位推進，必要時保留最小可重跑檢查；不新增派工、分頁、發布或重算修正輪次。
 
-Codex 與 Claude Code 讀同一份共用指引，使用者照常以自然語言交辦，不需要輸入 `/tdd`、`/poteto-mode` 或另外選模式。方法的輸出與證據寫入既有任務／批次紀錄；普通開發仍由單一 Codex 自檢，成果待公司驗證。工程方法不增加派工、費用、外部寫入或高風險操作授權，不取代原驗收、持久 7 輪、控制者與單一寫入者規則；依新任務或明確版本交接採用，不默改在途工作。
+Codex 與 Claude Code 讀同一份共用指引，使用者照常以自然語言交辦，不需要輸入 `/tdd`、`/poteto-mode` 或另外選模式。方法的輸出與證據寫入既有任務／批次紀錄；普通開發仍由單一 Codex 自檢，成果待公司驗證。工程方法不增加派工、費用、外部寫入或高風險操作授權，不取代原驗收、持久 3 輪、控制者與單一寫入者規則；依新任務或明確版本交接採用，不默改在途工作。
+
+## 按任務補充流程
+
+保持單一共用入口，Codex／Claude Code以自然語言交辦；只讀當前需要的參考，不一次載入整套：
+
+| 任務 | 第一次相關操作前讀取 |
+| --- | --- |
+| bug／回歸與便宜局部測試 | [修錯與TDD](references/bug-fix.md) |
+| 修改影響其他路徑、狀態或邊界 | [修正影響](references/blast-radius.md) |
+| 已明確交接的獨立審查 | [找反例](references/adversarial-review.md) |
+| 有證據的同類錯誤反覆發生 | [防止重犯](references/prevent-recurrence.md) |
+| 多步核對、封存與用量整理 | [效率與共用工具](references/efficient-execution.md) |
+| 專案需要建立／維護驗證技能或形式驗證 | [按需驗證能力](references/verification-skills.md) |
+
+交接後由控制者統一追蹤，桌面處理必要修正、決策與最後交付。已知獨立只讀檢查可安全批次執行並逐項檢查結果；其他操作按依賴與授權依序執行。固定核對使用共用 scripts/company_evidence.py，完整證據留磁碟、模型讀摘要與例外；動態控制與必要關卡不因精簡省略。這些方法不自行開角色、切模型、建立PR或發布；按需項目有相符任務及授權才啟用。
 
 ## 高風險：先交使用者決定
 
@@ -55,7 +72,7 @@ Codex 與 Claude Code 讀同一份共用指引，使用者照常以自然語言�
 
 交接前保存可核對的候選版本與 diff、需求／契約、範圍、測試、未解問題與高風險待決策清單；只驗當前明確專案與批次及其受影響範圍，不遍掃所有專案。有多個可能目標且無法確定時先保存，不猜目標啟動。桌面停止競寫同一批次，控制者接單後成為正式批次紀錄的單一寫入者。
 
-交接時必讀 [批次驗證與 7 輪停止規則](references/batch-verification.md)。審查必須獨立於實作上下文；修正由開發者進行，審查者不改受審來源。證據綁定實際候選版本；必要機械檢查、受影響整合與實際 UI 驗證通過後才驗收。發現缺失後自動做已授權、非高風險修正與複驗，不逐輪請示。
+交接時必讀 [批次驗證與 3 輪停止規則](references/batch-verification.md)。審查必須獨立於實作上下文；修正由開發者進行，審查者不改受審來源。證據綁定實際候選版本；必要機械檢查、受影響整合與實際 UI 驗證通過後才驗收。發現缺失後自動做已授權、非高風險修正與複驗，不逐輪請示。
 
 ## 最少必要上下文與背景執行
 

@@ -2,7 +2,7 @@
 
 本庫保存 D0.7 作業規範草案；先依 [任務分級](standards/08-task-tiers.md) 選 S／M／L、角色、必要閱讀及審查。**讀到本庫不等於獲得安裝、啟動 Agents 或操作產品的授權。** 使用者明確要求的文件維護、提交及推送，可在該授權範圍內完成。
 
-若目前環境已明確採用 `LOCAL-SOLO-BATCH-1`、`LOCAL-HERDR-LAYOUT-1` 與 `LOCAL-ENGINEERING-METHODS-1`，先核對 [Mac 本機 profile](profiles/mac-local/README.md)及實際已安裝的共用技能。該 profile 的角色啟動、持久7輪與按任務工程方法依使用者有效指示適用；下方 D0.7 原流程不覆蓋已生效的本機政策。未採用的環境不因讀到檔案自動啟用、安裝或切換在途任務。
+若目前環境已明確採用 `LOCAL-SOLO-BATCH-1`、`LOCAL-HERDR-LAYOUT-1` 、`LOCAL-ENGINEERING-METHODS-1` 及後續明確採用的 `LOCAL-ENGINEERING-WORKFLOW-2`，先核對 [Mac 本機 profile](profiles/mac-local/README.md)及實際已安裝的共用技能。該 profile 的角色啟動、按任務工程流程與新版持久3輪上限依使用者有效指示及實際已安裝版本適用；卡住提早詢問，舊批次不默改；下方 D0.7 原流程不覆蓋已生效的本機政策。未採用的環境不因讀到檔案自動啟用、安裝或切換在途任務。
 
 ## 首次接手
 
