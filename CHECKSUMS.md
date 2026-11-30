@@ -9,11 +9,11 @@
 | [CLAUDE.md](CLAUDE.md) | 186 | `095760ce80db32992d1789b0b99f46c2f5692e2f12e25e146e251d1497fd8558` |
 | [DRAFT-D0.7.md](DRAFT-D0.7.md) | 70847 | `4ca80b1a07d67f0572fad0d515977c8fcde81cfd1041cffe59dd85a2d7319e71` |
 | [READING-MANIFEST.md](READING-MANIFEST.md) | 3204 | `ab27d98ae0dba601f3a457de4dc2f2e3f6339e71c7ea0f61c465b1086ba085cd` |
-| [README.md](README.md) | 9037 | `b98fe48a3c6008159c1b0be2f9b30cd87af77ff7d2a501cdd64a1ad070187c9b` |
+| [README.md](README.md) | 9150 | `8dc933aa15be171d8f2c08a12ad2c76d01e92b714f698a6be4499bcabfbd9320` |
 | [VERSION.md](VERSION.md) | 2388 | `35b54834d6b88f695047109e06f25d949ea0c55944dbff516c2bd97d99ac08be` |
-| [profiles/mac-local/README.md](profiles/mac-local/README.md) | 5573 | `bc9cccbe7486baa336a5eeb05df70df94c01364a6d96e11fe8f34a6fd273641a` |
+| [profiles/mac-local/README.md](profiles/mac-local/README.md) | 5759 | `ebe59b8bf57edab3ba43c8556dc5fd6092d80c6459e8a4321ea07ea648bd7190` |
 | [profiles/mac-local/UPSTREAM-PSTACK-LICENSE.txt](profiles/mac-local/UPSTREAM-PSTACK-LICENSE.txt) | 1067 | `bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e` |
-| [profiles/mac-local/VERIFICATION.md](profiles/mac-local/VERIFICATION.md) | 5109 | `3b8ef2b3b630e73011e2ac08acaaa737ea408c165ca756c926869fcb2426c3ce` |
+| [profiles/mac-local/VERIFICATION.md](profiles/mac-local/VERIFICATION.md) | 6100 | `bcc239fbcb39771516e2277daf050ab87f5f8288edcf665148bc5d899273c25e` |
 | [profiles/mac-local/ai-company/SKILL.md](profiles/mac-local/ai-company/SKILL.md) | 12077 | `ed4537bf70d641b5f3637489a04ccfad1508a91cf5afa041533531248782de20` |
 | [profiles/mac-local/ai-company/policy.json](profiles/mac-local/ai-company/policy.json) | 568 | `140061956042782df8ae3e4ccc4822535008f57bf979d5dfb6983a31a22bd8cf` |
 | [profiles/mac-local/ai-company/references/adversarial-review.md](profiles/mac-local/ai-company/references/adversarial-review.md) | 1965 | `17789ae8cd34d807791fdf1c347439cdf57452cb12ed751b582de44f11a206e8` |
